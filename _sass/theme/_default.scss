@@ -38,8 +38,8 @@ $sidebar-screen-min-width   : 1024px;
     --global-link-color-hover           : #e84a27;  // accent hover: orange
     --global-link-color-visited         : #1e4b8f;
     --global-accent-color               : #556b2f;  // olive green: section headers  
-    --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
+    --global-masthead-link-color        : #556b2f;  // olive: top bar menu
+    --global-masthead-link-color-hover  : #3b4a20;  // darker olive on hover
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$lighter-gray};
