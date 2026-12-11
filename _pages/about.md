@@ -24,16 +24,16 @@ News
 Publications 
 ===== 
 1. **SkyLog: Reducing Cost and Latency in a Multi-Cloud Shared Log** <br>
-by Xuhao Luo, <ins>Emaan Atique</ins>, Aishwarya Ganesan, Ramnatthan Alagappan <br>
+Xuhao Luo, <ins>Emaan Atique</ins>, Aishwarya Ganesan, Ramnatthan Alagappan <br>
 To appear in the 24th USENIX Symposium on Networked Systems Design and Implementation (**NSDI'27**)
 
 2. **Uncovering the Hidden Data Costs of Mobile YouTube Ads** <br>
-by <ins>Emaan Atique</ins>, Saad Sher Alam, Harris Ahmad, Zafar Ayyub Qazi, Ihsan Ayyub Qazi <br>
+<ins>Emaan Atique</ins>, Saad Sher Alam, Harris Ahmad, Zafar Ayyub Qazi, Ihsan Ayyub Qazi <br>
 In Proceedings of the 33rd ACM Web Conference (**TheWebConf'24**), Sentosa, Singapore <br>
 [[paper](/files/ytafford-www'24.pdf){:target="_blank"}, [code](https://github.com/nsgLUMS/videoads-affordability-www24){:target="_blank"}]
 
 3. **Investigating Phishing Threats in the Email Browsing Experience of Visually Impaired Individuals** <br>
-by Emaan Bilal Khan, <ins>Emaan Atique</ins>, Mobin Javed <br>
+Emaan Bilal Khan, <ins>Emaan Atique</ins>, Mobin Javed <br>
 In Proceedings of the CHI Conference on Human Factors in Computing Systems (**CHI EA'24**), Honolulu, USA <br>
 [[paper](/files/phishing-CHI24.pdf){:target="_blank"}]
 
