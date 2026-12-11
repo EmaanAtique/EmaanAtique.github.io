@@ -22,7 +22,7 @@ repository               : "EmaanAtique/EmaanAtique.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile-pic.png"
+  avatar           : "profile-pic.jpg"
   name             : "Emaan Atique"
   pronouns         : # example: "she/her"  
   bio              : "CS PhD Student at the University of Illinois Urbana-Champaign (UIUC)"
